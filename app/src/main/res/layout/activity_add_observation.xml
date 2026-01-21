@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".activity.AddObservationActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Observation"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Ô nhập mô tả -->
+        <EditText
+            android:id="@+id/etObservation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Describe your observation..."
+            android:background="@drawable/edittext_bg"
+            android:minHeight="80dp"
+            android:gravity="top|start"
+            android:padding="10dp"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Thời gian -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Time of Observation"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etObsTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Ghi chú -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Additional Comments (Optional)"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etObsComments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Any extra details or notes..."
+            android:background="@drawable/edittext_bg"
+            android:minHeight="60dp"
+            android:gravity="top|start"
+            android:padding="10dp"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Nút lưu -->
+        <Button
+            android:id="@+id/btnSaveObs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Observation"
+            android:backgroundTint="#00B14F"
+            android:textColor="@android:color/white"
+            android:textAllCaps="false"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Nút hủy -->
+        <Button
+            android:id="@+id/btnCancelObs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:textColor="@android:color/black"
+            android:backgroundTint="#E0E0E0"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

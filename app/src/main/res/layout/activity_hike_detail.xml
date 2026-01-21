@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ====== Header ====== -->
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hike Name"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#222"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:textColor="#666"
+            android:paddingBottom="12dp" />
+
+        <!-- ====== Card: General Info ====== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:elevation="2dp">
+
+            <!-- Date -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="4dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📅 Date:"
+                    android:textSize="15sp"
+                    android:textColor="#444"
+                    android:layout_weight="1" />
+                <TextView
+                    android:id="@+id/tvDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12 October 2025"
+                    android:textSize="15sp"
+                    android:textColor="#222"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Parking -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="4dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🅿️ Parking:"
+                    android:textSize="15sp"
+                    android:textColor="#444"
+                    android:layout_weight="1" />
+                <TextView
+                    android:id="@+id/tvParking"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Available"
+                    android:textSize="15sp"
+                    android:textColor="#222"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Length -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="4dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📏 Length:"
+                    android:textSize="15sp"
+                    android:textColor="#444"
+                    android:layout_weight="1" />
+                <TextView
+                    android:id="@+id/tvLength"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="7.5 km"
+                    android:textSize="15sp"
+                    android:textColor="#222"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Difficulty -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="4dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💪 Difficulty:"
+                    android:textSize="15sp"
+                    android:textColor="#444"
+                    android:layout_weight="1" />
+                <TextView
+                    android:id="@+id/tvDifficulty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Moderate"
+                    android:textSize="15sp"
+                    android:textColor="#222"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Estimated Time -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingBottom="4dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏱ Estimated Time:"
+                    android:textSize="15sp"
+                    android:textColor="#444"
+                    android:layout_weight="1" />
+                <TextView
+                    android:id="@+id/tvEstTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3h 20m"
+                    android:textSize="15sp"
+                    android:textColor="#222"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Contact -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📞 Contact:"
+                    android:textSize="15sp"
+                    android:textColor="#444"
+                    android:layout_weight="1" />
+                <TextView
+                    android:id="@+id/tvContact"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0123456789"
+                    android:textSize="15sp"
+                    android:textColor="#222"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- ====== Description ====== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A beautiful trail through forest and hills..."
+            android:textSize="15sp"
+            android:textColor="#555"
+            android:background="@drawable/bg_card"
+            android:padding="12dp"
+            android:elevation="1dp" />
+
+        <!-- ====== Buttons ====== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp">
+
+            <Button
+                android:id="@+id/btnBackMain"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Back"
+                android:backgroundTint="#9E9E9E"
+                android:textColor="#FFF"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnEditHike"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Edit"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFF"
+                android:layout_marginHorizontal="4dp" />
+
+            <Button
+                android:id="@+id/btnDeleteHike"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Delete"
+                android:backgroundTint="#F44336"
+                android:textColor="#FFF"
+                android:layout_marginStart="4dp" />
+        </LinearLayout>
+
+        <!-- ====== Observations Section ====== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Observations"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:paddingTop="20dp"
+            android:paddingBottom="6dp" />
+
+        <Button
+            android:id="@+id/btnAddObs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Observation"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFF"
+            android:layout_marginBottom="8dp" />
+
+        <ListView
+            android:id="@+id/lvObs"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:divider="@android:color/darker_gray"
+            android:dividerHeight="1dp"
+            android:background="@drawable/bg_card"
+            android:elevation="1dp" />
+
+    </LinearLayout>
+</ScrollView>

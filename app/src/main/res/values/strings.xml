@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ContactDatabase</string>
+    <string-array name="difficulty_array">
+        <item>All</item>
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+
+    <string-array name="length_condition_array">
+        <item>None</item>
+        <item>Less than</item>
+        <item>Greater than</item>
+    </string-array>
+</resources>

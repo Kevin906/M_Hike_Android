@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/item_card_bg">
+
+    <TextView
+        android:id="@+id/tvHikeName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hike Name"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="#222222" />
+
+    <TextView
+        android:id="@+id/tvHikeDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date: 2025-10-10"
+        android:textSize="13sp"
+        android:textColor="#555555"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvHikeLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location: Ha Noi"
+        android:textSize="13sp"
+        android:textColor="#555555" />
+
+    <TextView
+        android:id="@+id/tvHikeDifficulty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Difficulty: Medium"
+        android:textSize="13sp"
+        android:textColor="#555555" />
+
+</LinearLayout>
